@@ -60,7 +60,7 @@ export default function InsightDetailPage({ params }: { params: { slug: string }
         </div>
       </section>
 
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl">
           <SectionHeading kicker="Continue Reading" title="Keep Reading" />
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">

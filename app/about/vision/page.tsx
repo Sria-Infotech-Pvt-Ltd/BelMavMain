@@ -18,7 +18,7 @@ export default function VisionPage() {
         description="Three words that shape how BelMav designs every engagement, every deliverable, and every conversation."
       />
       <VisionPillars />
-      <section className="py-24 bg-belmav-black text-belmav-white text-center">
+      <section className="py-16 bg-belmav-black text-belmav-white text-center">
         <div className="container-xl max-w-2xl mx-auto">
           <h2 className="text-3xl font-extrabold">See how this vision plays out in practice</h2>
           <div className="mt-8 flex justify-center">

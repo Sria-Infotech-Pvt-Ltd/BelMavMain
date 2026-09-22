@@ -37,6 +37,13 @@ export const metadata: Metadata = {
     url: SITE.url,
     siteName: SITE.name,
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${SITE.name} — ${SITE.positioning}` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE.name} | ${SITE.positioning}`,
+    description: SITE.description,
+    images: ["/og-image.png"],
   },
 };
 

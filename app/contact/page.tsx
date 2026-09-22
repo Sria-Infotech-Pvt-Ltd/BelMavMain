@@ -18,7 +18,7 @@ export default function ContactPage() {
         title="Talk to an SAP Expert"
         description="Tell us where you are and where you want to go. An SAP Finance expert will respond—with substance."
       />
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 lg:grid-cols-3 gap-16">
           <div className="lg:col-span-2">
             <ContactForm />

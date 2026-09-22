@@ -30,7 +30,7 @@ export default function SuccessStoriesPage() {
           </p>
         </div>
       </section>
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 md:grid-cols-2 gap-6">
           {successStories.map((s, i) => (
             <ScrollReveal key={s.slug} delay={i * 0.08}>

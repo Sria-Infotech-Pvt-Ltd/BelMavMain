@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, X } from "lucide-react";
@@ -18,7 +19,9 @@ export default function MobileMenu({ onClose }: { onClose: () => void }) {
       className="fixed inset-0 z-[100] bg-belmav-black text-belmav-white overflow-y-auto"
     >
       <div className="container-xl flex items-center justify-between py-6">
-        <span className="text-lg font-extrabold">BelMav</span>
+        <Link href="/" onClick={onClose} className="inline-flex items-center bg-belmav-white px-3 py-2" aria-label="BelMav Info Tech — home">
+          <Image src="/logo-t.png" alt="BelMav Info Tech" width={1647} height={955} className="h-9 w-auto" />
+        </Link>
         <button
           aria-label="Close menu"
           onClick={onClose}

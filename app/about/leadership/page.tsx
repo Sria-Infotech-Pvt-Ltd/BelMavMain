@@ -20,7 +20,7 @@ export default function LeadershipPage() {
         title="Led by Practitioners."
         description="BelMav leadership profiles are being finalized. This page is CMS-ready: portraits, names, roles, and messages will appear here once approved."
       />
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <p className="max-w-2xl text-sm leading-relaxed text-belmav-black/50 mb-14">
             BelMav publishes real people, not stock leadership. Profiles appear here only when they are accurate
@@ -37,7 +37,7 @@ export default function LeadershipPage() {
           </div>
         </div>
       </section>
-      <section className="py-24 bg-belmav-mist text-center">
+      <section className="py-16 bg-belmav-mist text-center">
         <div className="container-xl max-w-2xl mx-auto">
           <SectionHeading align="center" className="mx-auto" kicker="Get In Touch" title="Talk Directly With an Expert." />
           <p className="mt-4 text-belmav-black/70">No layers, no handoffs. Start the conversation with the people who do the work.</p>

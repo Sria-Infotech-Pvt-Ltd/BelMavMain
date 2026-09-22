@@ -118,7 +118,7 @@ function PinnedJourney() {
 
   return (
     <div ref={sectionRef} style={{ height: `calc(100vh + ${extraScroll}px)` }} className="relative">
-      <div className="sticky top-0 flex h-screen flex-col justify-center overflow-hidden py-10">
+      <div className="sticky top-0 flex h-screen flex-col justify-start overflow-hidden pt-20 pb-10">
         <div className="container-xl">
           <Header />
         </div>

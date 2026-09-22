@@ -1,8 +1,9 @@
 "use client";
 
 import { useState, FormEvent } from "react";
-import { CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { CheckCircle2, AlertCircle } from "lucide-react";
 import { PrimaryButtonEl } from "./buttons";
+import { SITE } from "@/lib/constants";
 
 type FormState = {
   name: string;
@@ -15,6 +16,7 @@ type FormState = {
   goal: string;
   message: string;
   consent: boolean;
+  website: string; // honeypot, must stay empty
 };
 
 const initialState: FormState = {
@@ -28,6 +30,7 @@ const initialState: FormState = {
   goal: "",
   message: "",
   consent: false,
+  website: "",
 };
 
 const areasOfInterest = [
@@ -57,10 +60,28 @@ function inputClass(hasError: boolean) {
   }`;
 }
 
+function buildMailto(form: FormState): string {
+  const lines = [
+    `Name: ${form.name}`,
+    `Company: ${form.company}`,
+    `Email: ${form.email}`,
+  ];
+  if (form.phone) lines.push(`Phone: ${form.phone}`);
+  if (form.country) lines.push(`Country: ${form.country}`);
+  if (form.landscape) lines.push(`Current SAP landscape: ${form.landscape}`);
+  if (form.interest) lines.push(`Area of interest: ${form.interest}`);
+  if (form.goal) lines.push(`Transformation goal: ${form.goal}`);
+  lines.push("", "Message:", form.message);
+
+  const subject = `Website enquiry from ${form.name}${form.company ? ` (${form.company})` : ""}`;
+  const body = lines.join("\n");
+  return `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 export default function ContactForm() {
   const [form, setForm] = useState<FormState>(initialState);
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
-  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
 
   function update<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -81,15 +102,13 @@ export default function ContactForm() {
     return Object.keys(next).length === 0;
   }
 
-  async function handleSubmit(e: FormEvent) {
+  function handleSubmit(e: FormEvent) {
     e.preventDefault();
     if (!validate()) {
       setStatus("error");
       return;
     }
-    setStatus("submitting");
-    // Client-side simulated submission — no backend configured.
-    await new Promise((resolve) => setTimeout(resolve, 1200));
+    window.location.href = buildMailto(form);
     setStatus("success");
   }
 
@@ -99,8 +118,8 @@ export default function ContactForm() {
         <CheckCircle2 className="mx-auto text-belmav-red" size={40} />
         <h3 className="mt-4 text-2xl font-extrabold text-belmav-black">Thank you, {form.name.split(" ")[0] || "there"}.</h3>
         <p className="mt-3 text-belmav-black/70 max-w-md mx-auto">
-          Thank you. Your message has been received. A member of the BelMav team will respond to{" "}
-          <span className="font-semibold">{form.email}</span> shortly.
+          We&apos;ve opened your email app with a message addressed to our team. Send it from there and we&apos;ll
+          reply to <span className="font-semibold">{form.email}</span> shortly.
         </p>
         <button
           onClick={() => {
@@ -211,6 +230,18 @@ export default function ContactForm() {
         </div>
       </div>
 
+      {/* Honeypot: hidden from people, bots fill it in */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+        <label htmlFor="website">Website</label>
+        <input
+          id="website"
+          tabIndex={-1}
+          autoComplete="off"
+          value={form.website}
+          onChange={(e) => update("website", e.target.value)}
+        />
+      </div>
+
       <div>
         <label className="flex items-start gap-3 text-sm text-belmav-black/80">
           <input
@@ -227,14 +258,8 @@ export default function ContactForm() {
         {errors.consent && <p className="mt-1 text-xs text-belmav-red">{errors.consent}</p>}
       </div>
 
-      <PrimaryButtonEl type="submit" disabled={status === "submitting"} className="w-full sm:w-auto">
-        {status === "submitting" ? (
-          <>
-            <Loader2 size={16} className="animate-spin" /> Sending...
-          </>
-        ) : (
-          "Send Message"
-        )}
+      <PrimaryButtonEl type="submit" className="w-full sm:w-auto">
+        Send Message
       </PrimaryButtonEl>
     </form>
   );

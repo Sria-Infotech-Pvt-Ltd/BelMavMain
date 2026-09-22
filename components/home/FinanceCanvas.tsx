@@ -78,7 +78,7 @@ export default function FinanceCanvas() {
             transition={{ duration: 0.35 }}
             className="border-l-2 border-belmav-gold pl-8"
           >
-            <p className="text-xs font-bold uppercase tracking-[0.3em] text-belmav-red">{activeSpoke.label}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.3em] text-belmav-gold">{activeSpoke.label}</p>
             <p className="mt-4 max-w-md text-xl md:text-2xl font-semibold leading-relaxed text-belmav-white">{activeSpoke.desc}</p>
             <Link
               href={activeSpoke.href}

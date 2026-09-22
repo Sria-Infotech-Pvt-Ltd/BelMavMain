@@ -187,7 +187,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. The BelMav Belief — light-gray section, scroll-linked per-word reveal */}
-      <section className="py-28 bg-belmav-mist">
+      <section className="py-20 bg-belmav-mist">
         <div className="container-xl">
           <p className="mb-8 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-belmav-red">
             <span className="h-[2px] w-8 bg-belmav-red" aria-hidden="true" />
@@ -198,7 +198,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. Core Expertise — dark section, 5 numbered rows */}
-      <section className="py-24 bg-belmav-black text-belmav-white">
+      <section className="py-16 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <div className="flex items-end justify-between flex-wrap gap-6">
             <ScrollReveal>
@@ -238,8 +238,8 @@ export default function HomePage() {
       </section>
 
       {/* 5. Finance Ecosystem diagram */}
-      <section className="py-28">
-        <div className="container-xl grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <section className="py-20">
+        <div className="container-xl grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <ScrollReveal>
             <SectionHeading kicker="Interactive" title="One Finance Core. Every Process Connected." description="Explore the SAP Finance ecosystem. Select a process to see how each part of the finance core connects to the whole." />
           </ScrollReveal>
@@ -250,12 +250,12 @@ export default function HomePage() {
       </section>
 
       {/* 5b. Transformation Story (The Journey) */}
-      <div className="py-28">
+      <div className="py-6">
         <TransformationStory />
       </div>
 
       {/* 6. ECC to S/4HANA black section */}
-      <section className="py-28 bg-belmav-black text-belmav-white">
+      <section className="py-20 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <SectionHeading kicker="ECC → S/4HANA" title="Your ECC Landscape Has a Future." description="Move from legacy complexity to a modern finance architecture with a transformation strategy designed around your business." dark />
           <div className="mt-10">
@@ -268,7 +268,7 @@ export default function HomePage() {
       </section>
 
       {/* 7b. Three Pathways recap */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <SectionHeading kicker="Three Pathways" title="Choose the Path That Fits Your Reality." />
           <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -285,7 +285,7 @@ export default function HomePage() {
       </section>
 
       {/* 8. Why BelMav — dark section, scroll-linked one-at-a-time reveal */}
-      <section className="py-24 bg-belmav-black text-belmav-white">
+      <section className="py-16 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <SectionHeading kicker="The Difference" title="Why BelMav?" dark />
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -308,7 +308,7 @@ export default function HomePage() {
       </section>
 
       {/* 9. Services grid — light-gray section */}
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl">
           <div className="flex items-end justify-between flex-wrap gap-6">
             <SectionHeading
@@ -334,7 +334,7 @@ export default function HomePage() {
       </section>
 
       {/* 10. Business Outcomes along the arc */}
-      <section className="relative py-28 bg-belmav-black text-belmav-white overflow-hidden">
+      <section className="relative py-20 bg-belmav-black text-belmav-white overflow-hidden">
         <div className="absolute inset-0 opacity-30">
           <TransformationArc className="w-full h-full" animate={false} />
         </div>
@@ -364,7 +364,7 @@ export default function HomePage() {
       </section>
 
       {/* 11. Transformation Navigator wizard — white section, split: heading/steps left, active question right */}
-      <section className="py-28 bg-belmav-white">
+      <section className="py-20 bg-belmav-white">
         <div className="container-xl">
           <NavigatorProvider>
             <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:items-start">
@@ -391,7 +391,7 @@ export default function HomePage() {
       </section>
 
       {/* 12. Finance Transformation Canvas */}
-      <section className="py-28 bg-belmav-black text-belmav-white">
+      <section className="py-20 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <SectionHeading kicker="Finance Transformation Canvas" title="Every Capability. One Transformation." dark />
           <div className="mt-14">
@@ -401,7 +401,7 @@ export default function HomePage() {
       </section>
 
       {/* 13. Our Approach — condensed 5-phase homepage teaser (fuller 7-stage version lives on /about/approach) */}
-      <section className="py-28">
+      <section className="py-20">
         <div className="container-xl">
           <SectionHeading kicker="Our Approach" title="A More Predictable Way to Transform." />
           <div className="mt-16">
@@ -414,7 +414,7 @@ export default function HomePage() {
       </section>
 
       {/* 14. Industries grid — dark section, staggered scroll reveal */}
-      <section className="py-24 bg-belmav-black text-belmav-white">
+      <section className="py-16 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <SectionHeading
             kicker="Industries"
@@ -438,7 +438,7 @@ export default function HomePage() {
       </section>
 
       {/* 15. Insights preview */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <div className="flex items-end justify-between flex-wrap gap-6">
             <SectionHeading kicker="Insights" title="Perspectives on SAP Finance Transformation." />
@@ -488,7 +488,7 @@ export default function HomePage() {
       </section>
 
       {/* 16. Success Stories preview — reference is border-y-2 border-ink bg-paper (white) */}
-      <section className="py-24 border-y-2 border-belmav-black bg-belmav-white">
+      <section className="py-16 border-y-2 border-belmav-black bg-belmav-white">
         <div className="container-xl">
           <div className="flex items-end justify-between flex-wrap gap-6">
             <SectionHeading kicker="Success Stories" title="Stories of Transformation, Told With Evidence." />
@@ -511,7 +511,7 @@ export default function HomePage() {
       </section>
 
       {/* 16b. About preview */}
-      <section className="py-24 md:py-32">
+      <section className="py-16 md:py-20">
         <div className="container-xl grid items-center gap-12 lg:grid-cols-2">
           <ScrollReveal>
             <SectionHeading kicker="About BelMav" title="Built Around a Simple Belief." />
@@ -532,7 +532,7 @@ export default function HomePage() {
       </section>
 
       {/* 17. FAQ */}
-      <section className="py-28">
+      <section className="py-20">
         <div className="container-xl max-w-3xl">
           <SectionHeading kicker="FAQ" title="Questions, Answered Honestly." description="The questions we hear most from CFOs, CIOs, and transformation leaders." />
           <div className="mt-10">
@@ -542,7 +542,7 @@ export default function HomePage() {
       </section>
 
       {/* 18. Final cinematic CTA */}
-      <section className="relative py-32 bg-belmav-black text-belmav-white overflow-hidden">
+      <section className="relative py-24 bg-belmav-black text-belmav-white overflow-hidden">
         <div className="absolute inset-0 flex items-center justify-center opacity-40">
           <TransformationArc className="w-full h-full" animate={false} />
         </div>

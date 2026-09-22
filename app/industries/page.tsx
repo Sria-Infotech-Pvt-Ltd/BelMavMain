@@ -28,7 +28,7 @@ export default function IndustriesPage() {
           </p>
         </div>
       </section>
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {industries.map((ind, i) => (

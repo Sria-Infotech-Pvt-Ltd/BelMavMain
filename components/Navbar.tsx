@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
@@ -43,15 +44,15 @@ export default function Navbar() {
         }`}
       >
         <div className="container-xl flex items-center justify-between h-20">
-          <Link href="/" className="flex flex-col leading-none">
-            <span className="flex items-center gap-2 font-extrabold text-xl tracking-tight">
-              <span className="inline-block h-3 w-3 bg-belmav-red" />
-              <span className="text-belmav-black">Bel</span>
-              <span className="-ml-2 text-belmav-gold">Mav</span>
-            </span>
-            <span className="mt-1 pl-5 text-[9px] font-semibold uppercase tracking-[0.22em] text-belmav-black/60">
-              IT Consulting <span className="text-belmav-red">and</span> Services
-            </span>
+          <Link href="/" className="flex items-center" aria-label="BelMav Info Tech — home">
+            <Image
+              src="/logo-t.png"
+              alt="BelMav Info Tech — IT Consulting and Services"
+              width={1647}
+              height={955}
+              priority
+              className="h-14 w-auto sm:h-16"
+            />
           </Link>
 
           <nav

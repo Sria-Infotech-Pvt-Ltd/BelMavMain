@@ -26,7 +26,7 @@ export default function CareersPage() {
         title="Build What's Next in SAP Finance"
         description="Join a consultancy where SAP Finance expertise is the main event — not a practice area between others."
       />
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <SectionHeading kicker="Working With Us" title="A culture built for people who take finance transformation seriously." />
           <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -42,7 +42,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl max-w-2xl">
           <SectionHeading kicker="Open Roles" title="Coming soon" />
           <p className="mt-6 text-belmav-black/70 leading-relaxed">
@@ -57,7 +57,7 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-belmav-black text-belmav-white text-center">
+      <section className="py-16 bg-belmav-black text-belmav-white text-center">
         <div className="container-xl max-w-2xl mx-auto">
           <h2 className="text-3xl font-extrabold">Interested in what we're building?</h2>
           <div className="mt-8 flex justify-center">

@@ -36,7 +36,7 @@ export default function SapTransformationPage() {
       </section>
 
       {/* Transformation Map — eight stages, stage 1 (Assessment) active by default */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <SectionHeading kicker="The Transformation Map" title="Eight stages. Zero improvisation." />
           <TransformationMap />
@@ -44,7 +44,7 @@ export default function SapTransformationPage() {
       </section>
 
       {/* Three Pathways recap */}
-      <section className="py-24 bg-belmav-black text-belmav-white">
+      <section className="py-16 bg-belmav-black text-belmav-white">
         <div className="container-xl">
           <SectionHeading
             dark

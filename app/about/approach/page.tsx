@@ -28,12 +28,12 @@ export default function ApproachPage() {
         title="A More Predictable Way to Transform."
         description="Seven stages. One discipline. The BelMav arc — from understanding your reality to optimizing your future."
       />
-      <section className="py-28">
+      <section className="py-20">
         <div className="container-xl">
           <Timeline steps={phases} scrollArc />
         </div>
       </section>
-      <section className="py-24 bg-belmav-black text-belmav-white text-center">
+      <section className="py-16 bg-belmav-black text-belmav-white text-center">
         <div className="container-xl max-w-2xl mx-auto">
           <SectionHeading dark align="center" className="mx-auto" kicker="Get Started" title="Ready to discuss your Discover phase?" />
           <div className="mt-8 flex justify-center">

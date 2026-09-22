@@ -124,7 +124,7 @@ export function CaseStudyCard({ item }: { item: SuccessStory }) {
       className="group flex flex-col justify-between border border-belmav-black/10 p-8 h-full bg-belmav-mist transition-colors duration-300 hover:bg-belmav-black hover:text-belmav-white"
     >
       <div>
-        <span className="text-xs font-semibold uppercase tracking-wide text-belmav-red">{item.industry}</span>
+        <span className="text-xs font-semibold uppercase tracking-wide text-belmav-red group-hover:text-belmav-gold">{item.industry}</span>
         <h3 className="mt-3 text-xl font-bold leading-snug">{item.title}</h3>
         <p className="mt-3 text-sm opacity-70 leading-relaxed">{item.descriptor}</p>
       </div>

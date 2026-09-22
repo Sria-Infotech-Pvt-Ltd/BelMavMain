@@ -28,7 +28,7 @@ export default function ServicesPage() {
           </p>
         </div>
       </section>
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-14">
           {services.map((s, i) => (
             <ScrollReveal key={s.slug} delay={(i % 3) * 0.06}>
@@ -37,7 +37,7 @@ export default function ServicesPage() {
           ))}
         </div>
       </section>
-      <section className="py-24 bg-belmav-mist text-center">
+      <section className="py-16 bg-belmav-mist text-center">
         <div className="container-xl">
           <SectionHeading align="center" className="mx-auto" kicker="Next Step" title="Let's scope the right service mix for you" />
           <div className="mt-8 flex justify-center">

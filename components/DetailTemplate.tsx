@@ -66,7 +66,7 @@ export default function DetailTemplate({
       </section>
 
       {/* Overview + Challenge */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 lg:grid-cols-2 gap-16">
           <ScrollReveal>
             <SectionHeading kicker="Overview" title="What this means for your organization" />
@@ -87,7 +87,7 @@ export default function DetailTemplate({
       </section>
 
       {/* What We Do */}
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl">
           <SectionHeading
             kicker={basePath === "/expertise" ? "What This Covers" : "What We Do"}
@@ -110,7 +110,7 @@ export default function DetailTemplate({
       </section>
 
       {/* Approach */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl">
           <SectionHeading kicker="Our Approach" title="A disciplined, predictable way to transform" align="left" />
           <div className="mt-16">
@@ -120,7 +120,7 @@ export default function DetailTemplate({
       </section>
 
       {/* Capabilities + Business Value */}
-      <section className="py-24 bg-belmav-black text-belmav-white">
+      <section className="py-16 bg-belmav-black text-belmav-white">
         <div className="container-xl grid grid-cols-1 lg:grid-cols-2 gap-16">
           <ScrollReveal>
             <SectionHeading kicker="Capabilities" title="What we bring" dark />
@@ -160,7 +160,7 @@ export default function DetailTemplate({
       </section>
 
       {/* FAQ */}
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl max-w-3xl">
           <SectionHeading kicker="FAQ" title="Common questions" />
           <div className="mt-10">
@@ -171,7 +171,7 @@ export default function DetailTemplate({
 
       {/* Related */}
       {relatedItems && relatedItems.length > 0 && (
-        <section className="py-24 bg-belmav-mist">
+        <section className="py-16 bg-belmav-mist">
           <div className="container-xl">
             <SectionHeading kicker={relatedLabel} title="You may also be interested in" />
             <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">

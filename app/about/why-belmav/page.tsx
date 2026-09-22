@@ -47,7 +47,7 @@ export default function WhyBelMavPage() {
   return (
     <div>
       <PageHero kicker="Why BelMav" title="Six commitments that shape every BelMav engagement" />
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
           {pillars.map((p, i) => (
             <ScrollReveal key={p.title} delay={i * 0.06}>
@@ -58,7 +58,7 @@ export default function WhyBelMavPage() {
           ))}
         </div>
       </section>
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl">
           <SectionHeading kicker="See It In Practice" title="These principles, applied through a structured method" />
           <div className="mt-8">

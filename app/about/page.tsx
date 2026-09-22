@@ -35,7 +35,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <ScrollReveal>
             <SectionHeading kicker="Who We Are" title="A specialist consultancy, by design" />
@@ -62,7 +62,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-belmav-mist">
+      <section className="py-16 bg-belmav-mist">
         <div className="container-xl">
           <SectionHeading kicker="Explore" title="Learn more about BelMav" />
           <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -76,7 +76,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-24 bg-belmav-black text-belmav-white text-center">
+      <section className="py-16 bg-belmav-black text-belmav-white text-center">
         <div className="container-xl max-w-2xl mx-auto">
           <h2 className="text-3xl font-extrabold">Built Around a Simple Belief.</h2>
           <p className="mt-4 text-belmav-white/70">Transformation should create clarity, not complexity. Let&apos;s talk about yours.</p>

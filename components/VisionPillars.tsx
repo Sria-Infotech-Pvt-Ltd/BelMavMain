@@ -37,7 +37,7 @@ export default function VisionPillars() {
     <>
       {pillars.map((p) => (
         <section key={p.word} className={`${p.bg} overflow-hidden`}>
-          <div className="container-xl py-24 md:py-32">
+          <div className="container-xl py-16 md:py-20">
             <div className="grid items-center gap-10 lg:grid-cols-2">
               <motion.h2
                 initial={{ opacity: 0, x: p.from }}

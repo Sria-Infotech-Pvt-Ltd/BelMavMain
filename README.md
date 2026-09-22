@@ -98,11 +98,9 @@ Typography is Manrope, loaded via `next/font/google` in `app/layout.tsx`.
   transitive `postcss`/`glob` dependencies that are only fully resolved by upgrading to
   Next.js 16, which is a breaking change out of scope for this build. Before production
   launch, plan and test a Next.js 15/16 upgrade.
-  Also apply real backend handling to the contact form (currently a client-side simulated
-  submission — no data is sent anywhere).
-- Contact form is intentionally **front-end only** (client-side validation + simulated
-  submission). Wire it to a real backend/email service (e.g. an API route, form service, or
-  CRM integration) before launch.
+- Contact form is client-side only: on submit it opens the visitor's email client with a
+  pre-filled message addressed to the team inbox (`SITE.email` in `lib/constants.ts`). No
+  server or email-sending service is involved.
 - Leadership bios, real case studies with client permission, and legal pages all need
   real content and legal sign-off before go-live, as noted above.
 - No analytics/consent-management tooling is wired in; add before launch if required for

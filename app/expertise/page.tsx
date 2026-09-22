@@ -29,7 +29,7 @@ export default function ExpertisePage() {
           </p>
         </div>
       </section>
-      <section className="py-24">
+      <section className="py-16">
         <div className="container-xl grid grid-cols-1 md:grid-cols-2 gap-6">
           {expertiseAreas.map((e, i) => (
             <ScrollReveal key={e.slug} delay={i * 0.06}>
@@ -38,7 +38,7 @@ export default function ExpertisePage() {
           ))}
         </div>
       </section>
-      <section className="py-24 bg-belmav-mist text-center">
+      <section className="py-16 bg-belmav-mist text-center">
         <div className="container-xl">
           <SectionHeading align="center" className="mx-auto" kicker="Next Step" title="Not sure where to start?" />
           <p className="mx-auto mt-6 max-w-xl text-belmav-black/65 leading-relaxed">
