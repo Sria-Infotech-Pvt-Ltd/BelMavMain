@@ -8,11 +8,11 @@ export default function MegaMenu({ item }: { item: NavItem }) {
   if (!item.columns) return null;
   return (
     <div
-      className="absolute left-1/2 top-full z-40 w-[min(90vw,820px)] -translate-x-1/2 pt-4"
+      className={`absolute left-0 top-full z-40 pt-2 ${item.columns.length > 1 ? "w-[620px]" : "w-[340px]"}`}
       role="menu"
     >
-      <div className="bg-belmav-black text-belmav-white shadow-2xl border-t-2 border-belmav-gold">
-        <div className="grid gap-8 p-8" style={{ gridTemplateColumns: `repeat(${item.columns.length}, minmax(0,1fr))` }}>
+      <div className="max-h-[calc(100vh-6rem)] overflow-y-auto bg-belmav-black text-belmav-white shadow-2xl border-t-2 border-belmav-gold">
+        <div className="grid gap-6 p-6" style={{ gridTemplateColumns: `repeat(${item.columns.length}, minmax(0,1fr))` }}>
           {item.columns.map((col) => (
             <div key={col.heading}>
               <p className="text-xs font-semibold tracking-[0.2em] uppercase text-belmav-gold mb-4">

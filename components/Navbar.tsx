@@ -26,6 +26,10 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    setActiveItem(null);
+  }, [pathname]);
+
+  useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -56,13 +60,13 @@ export default function Navbar() {
           </Link>
 
           <nav
-            className="hidden lg:flex items-center gap-1"
+            className="hidden xl:flex self-stretch items-stretch gap-1"
             onMouseLeave={() => setActiveItem(null)}
           >
             {mainNav.map((item) => (
               <div
                 key={item.label}
-                className="relative"
+                className="relative flex items-center"
                 onMouseEnter={() => setActiveItem(item.label)}
               >
                 <Link
@@ -81,8 +85,9 @@ export default function Navbar() {
             {utilityNav.map((item) => (
               <Link
                 key={item.href}
+                onMouseEnter={() => setActiveItem(null)}
                 href={item.href}
-                className="px-4 py-2 text-sm font-semibold text-belmav-black hover:text-belmav-red transition-colors"
+                className="flex items-center px-4 py-2 text-sm font-semibold text-belmav-black hover:text-belmav-red transition-colors"
               >
                 {item.label}
               </Link>
@@ -94,7 +99,7 @@ export default function Navbar() {
               Talk to an SAP Expert
             </PrimaryButton>
             <button
-              className="lg:hidden p-2 text-belmav-black"
+              className="xl:hidden p-2 text-belmav-black"
               aria-label="Open menu"
               onClick={() => setMobileOpen(true)}
             >
