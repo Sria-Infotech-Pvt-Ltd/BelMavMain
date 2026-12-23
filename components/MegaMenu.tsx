@@ -4,7 +4,7 @@ import Link from "next/link";
 import { NavItem } from "@/lib/nav";
 import { ArrowRight } from "lucide-react";
 
-export default function MegaMenu({ item }: { item: NavItem }) {
+export default function MegaMenu({ item }: { item: NavItem }) {  
   if (!item.columns) return null;
   return (
     <div
