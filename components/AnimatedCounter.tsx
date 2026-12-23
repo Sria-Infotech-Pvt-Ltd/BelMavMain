@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
-
+//test
 /**
  * AnimatedCounter — for qualitative / labeled counters only.
  * Never used to display fabricated statistics.
